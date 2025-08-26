@@ -1,0 +1,5 @@
+*.gcode
+*.3mf
+LightSwitchPanel/SwitchTemplate.stl
+TextTests/TextTests.stl
+TextTests/TextTests2.stl
