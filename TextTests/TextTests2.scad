@@ -7,15 +7,14 @@ module text_test(font, size, height) {
 }
 
 union() {
-    cube([120,55,.6],true);
+    cube([120,36,.6],true);
     echo(to_upper("hello"));
-    translate([0,-8,.3]) {
-        translate([0, 28, 0]) text_test("DejaVu Sans", 3.5, .4);
-        translate([0, 22, 0]) text_test("DejaVu Sans Mono", 4, .4);
-        translate([0, 16, 0]) text_test("Overpass Mono:style=Bold", 4, .4);
-        translate([0, 8, 0]) text_test("Overpass:style=Bold", 4.5, .4);
-        translate([0, 0, 0]) text_test("Overpass Mono", 4.5, .4);
-        translate([0,-8, 0]) text_test("Overpass", 5, .4);
-        translate([0,-16, 0]) text_test("Overpass Mono",5.5, .4);
+    translate([0,-18,.495]) {
+        translate([0, 30, 0]) text_test("Liberation Mono", 3, 0.2);
+        translate([0, 25, 0]) text_test("Liberation Mono", 3.5, 0.2);
+        translate([0, 19, 0]) text_test("Liberation Mono", 4, 0.2);
+        translate([0, 14, 0]) text_test("Liberation Mono:style=Bold", 3, 0.2);
+        translate([0, 9, 0]) text_test("Liberation Mono:style=Bold", 3.5, 0.2);
+        translate([0, 3, 0]) text_test("Liberation Mono:style=Bold", 4, 0.2);
     }
 }
